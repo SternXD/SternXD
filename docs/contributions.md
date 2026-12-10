@@ -1,7 +1,7 @@
 # Contributions
 
 This page is automatically updated with all **public** merged pull requests by [@SternXD](https://github.com/SternXD).
-Total public PRs merged: **228**
+Total public PRs merged: **230**
 
 ---
 
@@ -26,6 +26,8 @@ Total public PRs merged: **228**
 - [wiki: Add admonitions for all guides](https://github.com/XboxEmulationHub/devmodewiki/pull/3) _(merged 2025-09-24)_
 
 ## [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2)
+- [Qt: Add reset buttons and prevent accidental scroll changes in settings](https://github.com/PCSX2/pcsx2/pull/15271) _(merged 2026-12-10)_
+- [FullscreenUI: Add graphics settings sidebar and align Graphics settings with Qt](https://github.com/PCSX2/pcsx2/pull/15238) _(merged 2026-12-10)_
 - [ImGuiOverlays: Fix save state selector staying after shutdown](https://github.com/PCSX2/pcsx2/pull/15259) _(merged 2026-12-08)_
 - [GS:DX12: Fix missed CheckFeatureSupport call](https://github.com/PCSX2/pcsx2/pull/15289) _(merged 2026-12-05)_
 - [GS:MTL: Fix -Wnontrivial-memcall warnings](https://github.com/PCSX2/pcsx2/pull/15244) _(merged 2026-11-27)_
