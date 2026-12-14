@@ -1,31 +1,13 @@
 # Contributions
 
 This page is automatically updated with all **public** merged pull requests by [@SternXD](https://github.com/SternXD).
-Total public PRs merged: **230**
+Total public PRs merged: **232**
 
 ---
 
-## [XboxEmulationHub/devmodewiki](https://github.com/XboxEmulationHub/devmodewiki)
-- [docs: Update Mesa guide](https://github.com/XboxEmulationHub/devmodewiki/pull/60) _(merged 2026-12-09)_
-- [feat: Redesign the wiki homepage and clean up the wiki](https://github.com/XboxEmulationHub/devmodewiki/pull/59) _(merged 2026-12-09)_
-- [docs: update XEHBot privacy policy](https://github.com/XboxEmulationHub/devmodewiki/pull/49) _(merged 2026-09-04)_
-- [docs: Update XBSX2 guide](https://github.com/XboxEmulationHub/devmodewiki/pull/48) _(merged 2026-09-01)_
-- [docs: Update compiling mesa guide](https://github.com/XboxEmulationHub/devmodewiki/pull/42) _(merged 2026-08-08)_
-- [build: Update all deps to their latest versions](https://github.com/XboxEmulationHub/devmodewiki/pull/36) _(merged 2026-07-15)_
-- [docs: Add privacy policy for discord server bot](https://github.com/XboxEmulationHub/devmodewiki/pull/31) _(merged 2026-06-12)_
-- [docs: Update ram limit number](https://github.com/XboxEmulationHub/devmodewiki/pull/21) _(merged 2026-05-12)_
-- [docs: Add compiling SDL3 guide and cleanup](https://github.com/XboxEmulationHub/devmodewiki/pull/19) _(merged 2026-05-11)_
-- [docs: Update mesa command to latest version available right now](https://github.com/XboxEmulationHub/devmodewiki/pull/18) _(merged 2026-05-11)_
-- [Revert "chore: Rename LICENSE to LICENSE.md"](https://github.com/XboxEmulationHub/devmodewiki/pull/17) _(merged 2026-05-11)_
-- [docs: Add all guides from EmulationRevival site](https://github.com/XboxEmulationHub/devmodewiki/pull/14) _(merged 2026-05-10)_
-- [chore: various updates](https://github.com/XboxEmulationHub/devmodewiki/pull/13) _(merged 2026-05-10)_
-- [docs: Make PPSSPP Guide more clear](https://github.com/XboxEmulationHub/devmodewiki/pull/12) _(merged 2026-03-11)_
-- [Docs: Add hyperlink to Xbox Dev Store](https://github.com/XboxEmulationHub/devmodewiki/pull/11) _(merged 2026-02-25)_
-- [chore: Fix up some stuff and rewrite XBSX2 build guide](https://github.com/XboxEmulationHub/devmodewiki/pull/8) _(merged 2026-02-17)_
-- [wiki: Replace placeholder logos new logo format and update favicon](https://github.com/XboxEmulationHub/devmodewiki/pull/5) _(merged 2025-09-25)_
-- [wiki: Add admonitions for all guides](https://github.com/XboxEmulationHub/devmodewiki/pull/3) _(merged 2025-09-24)_
-
 ## [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2)
+- [Qt: Make scroll wheel behavior configurable](https://github.com/PCSX2/pcsx2/pull/15326) _(merged 2026-12-14)_
+- [Qt: Fix missing PS1 Analog Controller icon](https://github.com/PCSX2/pcsx2/pull/15323) _(merged 2026-12-14)_
 - [Qt: Add reset buttons and prevent accidental scroll changes in settings](https://github.com/PCSX2/pcsx2/pull/15271) _(merged 2026-12-10)_
 - [FullscreenUI: Add graphics settings sidebar and align Graphics settings with Qt](https://github.com/PCSX2/pcsx2/pull/15238) _(merged 2026-12-10)_
 - [ImGuiOverlays: Fix save state selector staying after shutdown](https://github.com/PCSX2/pcsx2/pull/15259) _(merged 2026-12-08)_
@@ -117,6 +99,26 @@ Total public PRs merged: **230**
 - [FSUI: Add Save State Incompatible Warning](https://github.com/PCSX2/pcsx2/pull/12763) _(merged 2025-06-29)_
 - [SaveState: Improve version incompatibility error message](https://github.com/PCSX2/pcsx2/pull/12754) _(merged 2025-06-29)_
 - [FSUI: Add RetroAchievements login dialog](https://github.com/PCSX2/pcsx2/pull/12740) _(merged 2025-06-29)_
+
+## [XboxEmulationHub/devmodewiki](https://github.com/XboxEmulationHub/devmodewiki)
+- [docs: Update Mesa guide](https://github.com/XboxEmulationHub/devmodewiki/pull/60) _(merged 2026-12-09)_
+- [feat: Redesign the wiki homepage and clean up the wiki](https://github.com/XboxEmulationHub/devmodewiki/pull/59) _(merged 2026-12-09)_
+- [docs: update XEHBot privacy policy](https://github.com/XboxEmulationHub/devmodewiki/pull/49) _(merged 2026-09-04)_
+- [docs: Update XBSX2 guide](https://github.com/XboxEmulationHub/devmodewiki/pull/48) _(merged 2026-09-01)_
+- [docs: Update compiling mesa guide](https://github.com/XboxEmulationHub/devmodewiki/pull/42) _(merged 2026-08-08)_
+- [build: Update all deps to their latest versions](https://github.com/XboxEmulationHub/devmodewiki/pull/36) _(merged 2026-07-15)_
+- [docs: Add privacy policy for discord server bot](https://github.com/XboxEmulationHub/devmodewiki/pull/31) _(merged 2026-06-12)_
+- [docs: Update ram limit number](https://github.com/XboxEmulationHub/devmodewiki/pull/21) _(merged 2026-05-12)_
+- [docs: Add compiling SDL3 guide and cleanup](https://github.com/XboxEmulationHub/devmodewiki/pull/19) _(merged 2026-05-11)_
+- [docs: Update mesa command to latest version available right now](https://github.com/XboxEmulationHub/devmodewiki/pull/18) _(merged 2026-05-11)_
+- [Revert "chore: Rename LICENSE to LICENSE.md"](https://github.com/XboxEmulationHub/devmodewiki/pull/17) _(merged 2026-05-11)_
+- [docs: Add all guides from EmulationRevival site](https://github.com/XboxEmulationHub/devmodewiki/pull/14) _(merged 2026-05-10)_
+- [chore: various updates](https://github.com/XboxEmulationHub/devmodewiki/pull/13) _(merged 2026-05-10)_
+- [docs: Make PPSSPP Guide more clear](https://github.com/XboxEmulationHub/devmodewiki/pull/12) _(merged 2026-03-11)_
+- [Docs: Add hyperlink to Xbox Dev Store](https://github.com/XboxEmulationHub/devmodewiki/pull/11) _(merged 2026-02-25)_
+- [chore: Fix up some stuff and rewrite XBSX2 build guide](https://github.com/XboxEmulationHub/devmodewiki/pull/8) _(merged 2026-02-17)_
+- [wiki: Replace placeholder logos new logo format and update favicon](https://github.com/XboxEmulationHub/devmodewiki/pull/5) _(merged 2025-09-25)_
+- [wiki: Add admonitions for all guides](https://github.com/XboxEmulationHub/devmodewiki/pull/3) _(merged 2025-09-24)_
 
 ## [PCSX2/myMCpp](https://github.com/PCSX2/myMCpp)
 - [Core/Renderer: Fix icon lighting and colors](https://github.com/PCSX2/myMCpp/pull/121) _(merged 2026-11-02)_
