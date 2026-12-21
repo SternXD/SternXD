@@ -1,11 +1,12 @@
 # Contributions
 
 This page is automatically updated with all **public** merged pull requests by [@SternXD](https://github.com/SternXD).
-Total public PRs merged: **232**
+Total public PRs merged: **234**
 
 ---
 
 ## [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2)
+- [Qt: Fix memory card eject button icon](https://github.com/PCSX2/pcsx2/pull/15362) _(merged 2026-12-21)_
 - [Qt: Make scroll wheel behavior configurable](https://github.com/PCSX2/pcsx2/pull/15326) _(merged 2026-12-14)_
 - [Qt: Fix missing PS1 Analog Controller icon](https://github.com/PCSX2/pcsx2/pull/15323) _(merged 2026-12-14)_
 - [Qt: Add reset buttons and prevent accidental scroll changes in settings](https://github.com/PCSX2/pcsx2/pull/15271) _(merged 2026-12-10)_
@@ -99,6 +100,20 @@ Total public PRs merged: **232**
 - [FSUI: Add Save State Incompatible Warning](https://github.com/PCSX2/pcsx2/pull/12763) _(merged 2025-06-29)_
 - [SaveState: Improve version incompatibility error message](https://github.com/PCSX2/pcsx2/pull/12754) _(merged 2025-06-29)_
 - [FSUI: Add RetroAchievements login dialog](https://github.com/PCSX2/pcsx2/pull/12740) _(merged 2025-06-29)_
+
+## [ymir-emu/Ymir](https://github.com/ymir-emu/Ymir)
+- [build: Switch from nightly to rolling releases](https://github.com/ymir-emu/Ymir/pull/984) _(merged 2026-12-20)_
+- [fix(build): Fix HLSL depfile generation for Visual Studio generator](https://github.com/ymir-emu/Ymir/pull/944) _(merged 2026-09-04)_
+- [fix(repo): Update links for new org](https://github.com/ymir-emu/Ymir/pull/934) _(merged 2026-08-20)_
+- [fix(app): Clean up emulator thread shutdown and audio sync](https://github.com/ymir-emu/Ymir/pull/933) _(merged 2026-08-20)_
+- [feat(gfx-mac): Implement Metal graphics renderer](https://github.com/ymir-emu/Ymir/pull/929) _(merged 2026-08-19)_
+- [fix(app): Remove uses of obsoleted ImGui APIs](https://github.com/ymir-emu/Ymir/pull/924) _(merged 2026-08-19)_
+- [fix(app): Fix double scaling the UI on macOS](https://github.com/ymir-emu/Ymir/pull/925) _(merged 2026-08-14)_
+- [feat(app): Add Discord RPC support](https://github.com/ymir-emu/Ymir/pull/917) _(merged 2026-07-23)_
+- [ymir-sdl3/App: Refactor app into modular services](https://github.com/ymir-emu/Ymir/pull/897) _(merged 2026-06-12)_
+- [SCSP/M68K: Threaded SCSP and M68K](https://github.com/ymir-emu/Ymir/pull/896) _(merged 2026-06-11)_
+- [SH-2/ImGui: Add SH-2 overclocking support](https://github.com/ymir-emu/Ymir/pull/895) _(merged 2026-06-11)_
+- [docs: Add privacy policy for mobile ports](https://github.com/ymir-emu/Ymir/pull/732) _(merged 2026-01-26)_
 
 ## [XboxEmulationHub/devmodewiki](https://github.com/XboxEmulationHub/devmodewiki)
 - [docs: Update Mesa guide](https://github.com/XboxEmulationHub/devmodewiki/pull/60) _(merged 2026-12-09)_
@@ -209,19 +224,6 @@ Total public PRs merged: **232**
 - [Docs: Fix typo for macOS support in requirements](https://github.com/PCSX2/pcsx2-net-www/pull/543) _(merged 2026-08-18)_
 - [docs: Update GS dump runner build instructions](https://github.com/PCSX2/pcsx2-net-www/pull/515) _(merged 2026-06-29)_
 - [Docs: Add Arch package list for building PCSX2](https://github.com/PCSX2/pcsx2-net-www/pull/483) _(merged 2026-02-04)_
-
-## [ymir-emu/Ymir](https://github.com/ymir-emu/Ymir)
-- [fix(build): Fix HLSL depfile generation for Visual Studio generator](https://github.com/ymir-emu/Ymir/pull/944) _(merged 2026-09-04)_
-- [fix(repo): Update links for new org](https://github.com/ymir-emu/Ymir/pull/934) _(merged 2026-08-20)_
-- [fix(app): Clean up emulator thread shutdown and audio sync](https://github.com/ymir-emu/Ymir/pull/933) _(merged 2026-08-20)_
-- [feat(gfx-mac): Implement Metal graphics renderer](https://github.com/ymir-emu/Ymir/pull/929) _(merged 2026-08-19)_
-- [fix(app): Remove uses of obsoleted ImGui APIs](https://github.com/ymir-emu/Ymir/pull/924) _(merged 2026-08-19)_
-- [fix(app): Fix double scaling the UI on macOS](https://github.com/ymir-emu/Ymir/pull/925) _(merged 2026-08-14)_
-- [feat(app): Add Discord RPC support](https://github.com/ymir-emu/Ymir/pull/917) _(merged 2026-07-23)_
-- [ymir-sdl3/App: Refactor app into modular services](https://github.com/ymir-emu/Ymir/pull/897) _(merged 2026-06-12)_
-- [SCSP/M68K: Threaded SCSP and M68K](https://github.com/ymir-emu/Ymir/pull/896) _(merged 2026-06-11)_
-- [SH-2/ImGui: Add SH-2 overclocking support](https://github.com/ymir-emu/Ymir/pull/895) _(merged 2026-06-11)_
-- [docs: Add privacy policy for mobile ports](https://github.com/ymir-emu/Ymir/pull/732) _(merged 2026-01-26)_
 
 ## [PCSX2/pcsx2-windows-dependencies](https://github.com/PCSX2/pcsx2-windows-dependencies)
 - [CI: Update runner to windows-2025-vs2026 and checkout action to v7](https://github.com/PCSX2/pcsx2-windows-dependencies/pull/7) _(merged 2026-09-01)_
