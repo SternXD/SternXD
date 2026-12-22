@@ -1,11 +1,14 @@
 # Contributions
 
 This page is automatically updated with all **public** merged pull requests by [@SternXD](https://github.com/SternXD).
-Total public PRs merged: **234**
+Total public PRs merged: **237**
 
 ---
 
 ## [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2)
+- [FullscreenUI: Add a Open Setup Guide button to the missing BIOS error dialog](https://github.com/PCSX2/pcsx2/pull/15365) _(merged 2026-12-22)_
+- [Qt/FullscreenUI: Add icons to controller and USB device type dropdowns](https://github.com/PCSX2/pcsx2/pull/15363) _(merged 2026-12-22)_
+- [GS:VK: Use sampled read access for feedback barriers](https://github.com/PCSX2/pcsx2/pull/15312) _(merged 2026-12-22)_
 - [Qt: Fix memory card eject button icon](https://github.com/PCSX2/pcsx2/pull/15362) _(merged 2026-12-21)_
 - [Qt: Make scroll wheel behavior configurable](https://github.com/PCSX2/pcsx2/pull/15326) _(merged 2026-12-14)_
 - [Qt: Fix missing PS1 Analog Controller icon](https://github.com/PCSX2/pcsx2/pull/15323) _(merged 2026-12-14)_
