@@ -1,11 +1,12 @@
 # Contributions
 
 This page is automatically updated with all **public** merged pull requests by [@SternXD](https://github.com/SternXD).
-Total public PRs merged: **237**
+Total public PRs merged: **238**
 
 ---
 
 ## [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2)
+- [Pad: Rename PS1 Analog Controller to DualShock (PS1)](https://github.com/PCSX2/pcsx2/pull/15379) _(merged 2026-12-26)_
 - [FullscreenUI: Add a Open Setup Guide button to the missing BIOS error dialog](https://github.com/PCSX2/pcsx2/pull/15365) _(merged 2026-12-22)_
 - [Qt/FullscreenUI: Add icons to controller and USB device type dropdowns](https://github.com/PCSX2/pcsx2/pull/15363) _(merged 2026-12-22)_
 - [GS:VK: Use sampled read access for feedback barriers](https://github.com/PCSX2/pcsx2/pull/15312) _(merged 2026-12-22)_
